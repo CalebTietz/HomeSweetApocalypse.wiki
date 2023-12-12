@@ -1,6 +1,6 @@
 ![SweetHome](https://github.com/CalebTietz/HomeSweetApocalypse/assets/122477625/39543aa8-8c9d-4cb9-ba35-d9a28e2119a7)
 
-Made by Caleb Tietz, Luke Serves, and Luke Zimmerer
+Made by Caleb Tietz, Luke Severs, and Luke Zimmerer
 
 Last Update: 12/8/23
 
@@ -28,4 +28,4 @@ _It's what you always feared! The zombie apocalypse is here and the hoards are c
 * **Platform Requirements:** Mouse and Keyboard
 * **Rating:** Ages 13+
 * **Genre:** Action, Shooter
-* **Authors:** Caleb Tietz, Luke Serves, and Luke Zimmerer
+* **Authors:** Caleb Tietz, Luke Severs, and Luke Zimmerer
